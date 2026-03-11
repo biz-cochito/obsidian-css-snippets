@@ -1,0 +1,36 @@
+.nav-files-container {
+    padding-right: 0px;
+    border-radius: 0 !important;
+}
+
+.nav-files-container.node-insert-event.show-unsupported {
+    position: relative;
+    padding-left: 0px;
+}
+
+body:not(.is-grabbing) .nav-file-title.is-active:hover,
+body:not(.is-grabbing) .nav-folder-title.is-active:hover,
+.nav-file-title.is-active,
+.nav-folder-title.is-active {
+    color: var(--nav-item-color-active);
+    background-color: var(--nav-item-background-active);
+    font-weight: var(--nav-item-weight-active);
+    border-radius: 0px;
+}
+
+.tree-item-self.nav-file-title.tappable.is-clickable {
+    padding-left: 4px !important;
+    padding-inline-start: 6px !important;
+}
+
+/* folder coloring/outlines */
+
+.tree-item.nav-folder {
+    margin-bottom: 0.15em;
+}
+
+/* Hover Effect */
+.nav-folder-children > .nav-folder:hover,
+.nav-files-container > div > .nav-folder:hover {
+    filter: brightness(0.9);
+}

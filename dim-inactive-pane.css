@@ -1,0 +1,4 @@
+div:not(.mod-active) > .workspace-leaf-content:not(.mod-active),
+div.workspace-tab-header.tappable.is-active:not(.mod-active) {
+  filter: contrast(.95);
+}

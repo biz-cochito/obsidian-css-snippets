@@ -1,0 +1,9 @@
+.callout-icon svg {
+  margin-inline-end: 0.25em;
+  height: calc(var(--icon-size) * 1.75);
+  width: calc(var(--icon-size) * 1.75);
+}
+
+.callout-title {
+  font-size: 1.25em;
+}

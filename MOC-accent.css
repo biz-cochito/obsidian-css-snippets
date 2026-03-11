@@ -1,0 +1,12 @@
+/**
+ * Highlight notes in the file explorer that are marked with the "LiMapPin" icon with the Iconize plugin.
+ * I use this to make my "Map of Content" notes stand out.
+ **/
+
+.tree-item-self.is-clickable:has(div[data-icon="LiMapPin"]) {
+  color: hsla(290, 40%, 60%, 1) !important;
+}
+
+.tree-item-self.has-focus:has(div[data-icon="LiMapPin"]) {
+  color: #f7f7f7 !important;
+}

@@ -1,0 +1,22 @@
+body {
+  --ribbon-padding: var(--size-4-1) !important;
+}
+
+.nav-header {
+  order: 2 !important;
+  border-top: var(--border-width) solid var(--background-modifier-border);
+  padding: var(--size-4-1) var(--size-4-1) 0 var(--size-4-1) !important;
+}
+
+.workspace-tab-header-container {
+  border-bottom: 1px solid var(--background-modifier-border);
+  
+}
+
+body:not(.is-mobile) .workspace-split.mod-left-split .workspace-sidedock-vault-profile {
+    flex: 0 0 auto;
+    gap: var(--size-4-1);
+    justify-content: space-between;
+    padding: 0 0 var(--size-4-1) 0 !important;
+    order: 1;
+}

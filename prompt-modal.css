@@ -1,0 +1,15 @@
+.theme-dark,
+.theme-light {
+  --prompt-width: 100%;
+  --prompt-max-height: 50%;
+}
+
+.modal-container:has(.prompt) {
+  align-items: end;
+}
+
+.modal-container.mod-dim .prompt {
+  border-bottom-right-radius: 0;
+  border-bottom-left-radius: 0;
+  top: unset;
+}

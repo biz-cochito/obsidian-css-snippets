@@ -1,0 +1,119 @@
+/* 
+Last updated 2024-11-18
+This solution is provided by TfT Hacker. Learn more at https://tfthacker.com
+*/
+
+.theme-dark {
+  .dashboard {
+    
+   /* h2 {
+      color: var(--flexoki-400);
+    }
+
+    h3 {
+      color: #AD8301;
+    } 
+
+    */
+    
+    .has-list-bullet {
+      margin-top: 12px !important;
+    }
+  }
+}
+
+.theme-light, .theme-dark {
+  .dashboard {
+
+    .has-list-bullet {
+      margin-top: 12px !important;
+    }
+  }
+}
+
+.dashboard .workspace-leaf-content .view-header {
+  display: none !important;
+}
+
+.dashboard.markdown-preview-view.is-readable-line-width .markdown-preview-section, .dashboard.markdown-preview-view.is-readable-line-width .markdown-preview-section>div {
+    padding-top: 0px;
+}
+
+.dashboard.markdown-preview-view.is-readable-line-width .markdown-preview-section,
+.dashboard.markdown-preview-view.is-readable-line-width .markdown-preview-section>div {
+  width: 100% !important;
+  max-width: 100% !important;
+}
+
+h2[data-heading=":LiToyBrick: Working On"] {
+	font-size: 1.8rem;
+	font-weight: 1000;
+}
+
+span[data-icon="LiToyBrick"] svg {
+	width: 28px;
+	height: 28px;
+	stroke-width: 2.5px;
+}
+
+.dashboard {
+    padding-left: 20px !important;
+    padding-right: 5px !important;
+    padding-top: 0px !important;
+}
+
+.dashboard .markdown-preview-section {
+    max-width: 100% !important;
+}
+
+/* Title at top of the document */
+.dashboard .markdown-preview-section .title {
+    top: 60px;
+    position: absolute;
+    font-size: 26pt !important;
+    font-weight: bolder;
+    letter-spacing: 8px;
+}
+
+.dashboard h2 {
+    font-size: 1.6rem;
+    margin-bottom: .5em;
+}
+
+.dashboard h3 {
+    margin-top: .95em !important;
+}
+
+/* Get rid of the parent bullet */
+.dashboard div.markdown-preview-section>div>ul>li>.list-bullet {
+    display: none !important;
+}
+
+/* Remove the indentation guide lines */
+.dashboard.markdown-rendered.show-indentation-guide li>ul::before,
+.dashboard.markdown-rendered.show-indentation-guide li>ol::before {
+    display: none;
+}
+
+div.markdown-preview-section>div>ul.has-list-bullet>li {
+    padding-left: 0px !important;
+}
+
+.dashboard div>ul {
+    list-style: none;
+    display: flex;
+    column-gap: 20px;
+    flex-flow: row wrap;
+}
+
+.dashboard div>ul>li {
+    min-width: 250px;
+    width: 10%;
+}
+
+
+/* Dataview support */
+.dashboard ul.dataview {
+    row-gap: 0px !important;
+    list-style-type: disc !important;
+}

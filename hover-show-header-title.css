@@ -1,0 +1,8 @@
+.view-header-title-container {
+  opacity: 0;
+  transition: 100ms;
+
+  &:hover {
+    opacity: 1;
+  }
+}

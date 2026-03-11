@@ -1,0 +1,17 @@
+.file-explorer-plus.pin-icon {
+    display: none;
+}
+
+body:not(.is-phone) .workspace-leaf.mod-active .tree-item-self.has-focus {
+    box-shadow: none !important;
+    	
+}
+
+.tree-item-self[data-treefocus-mode="HIGHLIGHT"] {
+    font-size: calc(var(--nav-item-size) * var(--treefocus-highlight-font-scale));
+    line-height: calc(var(--line-height-tight) * var(--treefocus-highlight-font-scale) * var(--treefocus-highlight-line-height-addition));
+    font-weight: var(--treefocus-highlight-font-weight) !important;
+    color: var(--text-color) !important;
+    transition: 500ms;
+}
+

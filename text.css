@@ -1,0 +1,53 @@
+:root,
+body.minimal-theme,
+.theme-light,
+.theme-dark {
+  --p-spacing: 1.5em !important;
+  --line-height: 1.5em;
+  --line-height-normal: 1.25;
+  --text-weight: 400;
+  --code-size: 0.9rem !important;
+
+  font-feature-settings:
+    "calt" 1 !important,
+    "liga" 1 !important;
+
+  --hf: "Inter Variable", "Inter";
+  --h2-font: var(--hf) !important;
+  --h1-font: var(--hf) !important;
+  --h3-font: var(--hf);
+
+  /*--h1-color: var(--color-accent); */
+
+  --h1-weight: 600 !important;
+  --h2-weight: 600;
+  --h3-weight: 500 !important;
+  --h1-size: 1.5rem !important;
+  --h2-size: 1.135rem !important;
+  --h3-size: 1.15rem !important;
+}
+
+.view-content {
+  h1,
+  h2,
+  h3,
+  p,
+  li,
+  ul,
+  ol {
+    font-feature-settings:
+      "calt" 1,
+      "liga" 1;
+  }
+}
+
+/* LaTeX */
+.math.is-loaded {
+  font-size: 1.3em;
+  color: var(--text-accent) !important;
+}
+
+.tree-item-inner.nav-folder-title-content {
+  font-weight: bold !important;
+}
+

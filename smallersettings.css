@@ -1,0 +1,39 @@
+/**
+ * Makes the setting pane smaller and moves it off to the side so you
+ * can see changes clearly when modifying appearance settings.
+**/
+
+.modal-container {
+  display: flex;
+  align-items: end;
+  justify-content: start;
+  background: transparent !important;
+}
+
+.modal.mod-settings,
+.modal.mod-community-modal {
+  padding: 0px;
+  max-height: 50%;
+  max-width: 60%;
+  border-top-left-radius: 0;
+  border-bottom-left-radius: 0;
+  border-bottom-right-radius: 0;
+
+  .vertical-tab-header {
+    padding: 0;
+  }
+
+  .vertical-tab-content {
+    padding: var(--size-4-2);
+    border-radius: var(--size-4-1);
+  }
+
+  .setting-items {
+    --setting-items-padding: var(--size-4-4) var(--size-4-2);
+    border-radius: var(--size-4-1) !important;
+  }
+
+  .vertical-tab-nav-item {
+    border-radius: 0;
+  }
+}

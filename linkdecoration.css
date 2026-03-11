@@ -1,0 +1,9 @@
+.theme-light,
+.theme-dark {
+  --link-decoration: none;
+
+  a.internal-link:hover {
+    text-decoration-style: wavy !important;
+    text-decoration-thickness: 1px;
+  }
+}

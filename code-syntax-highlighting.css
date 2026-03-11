@@ -1,0 +1,18 @@
+.minimal-theme body {
+    /* Code */
+    --code-white-space: pre-wrap;
+    --code-size: var(--font-smaller);
+    --code-background: var(--flexoki-950);
+    --code-normal: var(--flexoki-200) !important;
+    --code-comment: var(--flexoki-600);
+    --code-function: var(--flexoki-magenta-400);
+    --code-important: var(--flexoki-paper);
+    --code-keyword: var(--flexoki-blue-500);
+    --code-property: var(--flexoki-purple-500);
+    --code-punctuation: var(--flexoki-200);
+    --code-string: var(--flexoki-cyan-300);
+    --code-tag: var(--flexoki-paper);
+    --code-value: var(--flexoki-green-500);
+    --text-code: var(--flexoki-paper);
+    --line-number-gutter-padding: 0px !important;
+}

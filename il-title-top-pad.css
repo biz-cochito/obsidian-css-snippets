@@ -1,0 +1,12 @@
+.view-header {
+  --file-header-border: 1px solid var(--ui1);
+}
+
+.is-readable-line-width {
+  --file-margins: 0 !important;
+}
+
+.inline-title {
+  padding-top: 0px;
+}
+

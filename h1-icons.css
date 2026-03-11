@@ -1,0 +1,9 @@
+h1 > a > span > svg {
+    width: 46px;
+    height: 46px;
+}
+
+.link-favicon {
+    height: 2em;
+    margin-right: 0.5em;
+}
