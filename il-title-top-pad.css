@@ -3,7 +3,7 @@
 }
 
 .is-readable-line-width {
-  --file-margins: 0 !important;
+  --file-margins: .5rem 0 0 0 !important;
 }
 
 .inline-title {
